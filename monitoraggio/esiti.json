@@ -1,1 +1,10 @@
-[]
+[
+ {"issue":50,"commento":"Esaminata: errore tecnico di lettura del comunicato Banca d'Italia (sito non raggiungibile dal cloud). Dati usura già al 4° trim. 2026; nessuna modifica. Riverifica a fine dicembre per il 1° trim. 2027.","chiudi":true},
+ {"issue":51,"commento":"Esaminata: stesso errore tecnico sull'usura; dati già aggiornati al 4° trim. 2026; nessuna modifica.","chiudi":true},
+ {"issue":52,"commento":"Esaminata: stesso errore tecnico sull'usura; dati già aggiornati al 4° trim. 2026; nessuna modifica.","chiudi":true},
+ {"issue":53,"commento":"Esaminata: errore tecnico usura e HTTP 504 transitorio sul controllo BCE; nessuna modifica ai dati.","chiudi":true},
+ {"issue":54,"commento":"Esaminata: GU n. 263 del 11/11/2026 (atto 26G00225, testo integrale letto). L'art. 15-bis sospende versamenti e adempimenti tributari dal 31/7 al 30/11/2026 (ripresa entro il 10/12/2026) solo per i soggetti con immobili sgomberati per il sisma dei Campi Flegrei del 31/7 e 1/8/2026, individuati dal Commissario straordinario. Misura locale e soggettiva: non incide sui termini ordinari di prescrizione e decadenza del calcolatore. Non rilevante; nessuna modifica.","chiudi":true},
+ {"issue":55,"commento":"Esaminata: errore tecnico sull'usura; dati già al 4° trim. 2026; nessuna modifica.","chiudi":true},
+ {"issue":56,"commento":"Esaminata: errore tecnico sull'usura; dati già al 4° trim. 2026; nessuna modifica.","chiudi":true},
+ {"issue":57,"commento":"Esaminata: errore tecnico sull'usura; dati già al 4° trim. 2026; nessuna modifica.","chiudi":true}
+]
