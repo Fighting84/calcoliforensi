@@ -1,1 +1,5 @@
-[]
+[
+ {"issue":58,"commento":"Esaminata: errore tecnico del controllo (bancaditalia.it non raggiungibile dal cloud). Dati usura già al 4° trim. 2026; nessuna modifica. Da riverificare a fine dicembre.","chiudi":true},
+ {"issue":59,"commento":"Esaminata: errore tecnico del controllo (bancaditalia.it non raggiungibile dal cloud). Dati usura già al 4° trim. 2026; nessuna modifica. Da riverificare a fine dicembre.","chiudi":true},
+ {"issue":61,"commento":"Esaminata: usura come sopra (errore tecnico, dati già al 4° trim. 2026); FOI HTTP 500 = errore transitorio del server, nessuna modifica.","chiudi":true}
+]
